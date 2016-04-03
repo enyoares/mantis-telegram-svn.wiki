@@ -9,6 +9,12 @@ https://core.telegram.org/bots
 https://core.telegram.org/bots/samples/hellobot
 https://irazasyed.github.io/telegram-bot-sdk/api/v2.0.0/Telegram/Bot/Commands.html
 https://github.com/irazasyed/telegram-bot-sdk
+* mantis/bug_update.php
+* config_inc.php
+* custom_function_api.php
+* checkincurl.php
+
+
 
 #mantis
 
