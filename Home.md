@@ -24,7 +24,7 @@ http://www.apmsetup.com/apmuse.php
 * http://isulnara.com/wp/archives/246
 
 #curl
-\`
+<code>
 @rem set DETAILS_FILE=svnfile_85869
 @rem set LOG_FILE=svnfile_85869_Log
 @rem echo p_JonghoonPark >> DETAILS_FILE%
@@ -37,4 +37,4 @@ http://www.apmsetup.com/apmuse.php
 curl -d "user=administrator&log=fixed #2 이건 내가 아는데 그냥 리소스 문제임... " http://localhost/scripts/checkincurl.php
 
 @rem curl -d "user=administrator&log=issue #2 한글 테스트" http://localhost/scripts/checkincurl.php
-\`
+</code>
